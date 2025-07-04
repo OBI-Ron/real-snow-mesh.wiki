@@ -34,7 +34,7 @@ became
     principled.inputs["Coat IOR"].default_value = 1.2
 
 
-I haven't the will or wherewithal to keep up to date with industry standards, and there is no reason to expect that this won't happen again.  What I noticed though is when I manually installed the original addon in Blender 4.3, There were many errors, and I was left with a material that had all of the required nodes, but none of the connections.  I also noticed that if I used the addon in 4.2.3 LTS, and saved the blend file, I could append the material to either 4.3 or 4.4 and use it without any issues.  There was nothing at all wrong with the shade, just the code that connected the nodes no longer worked.
+I haven't the will or wherewithal to keep up to date with industry standards, and there is no reason to expect that this won't happen again.  What I noticed though is when I manually installed the original addon in Blender 4.3, There were many errors, and I was left with a material that had all of the required nodes, but none of the connections.  I also noticed that if I used the addon in 4.2.3 LTS, and saved the blend file, I could append the material to either 4.3 or 4.4 and use it without any issues.  There was nothing at all wrong with the shader, just the code that connected the nodes no longer worked.
 
 So, the next order of business is to get out of the shader creation business altogether, perhaps shipping the addon with a blend file that contains the shader and appending it to the current blend file, or simply no material at all.
 
